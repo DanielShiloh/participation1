@@ -7,5 +7,8 @@ for order in range(len(sandwich_orders)):
     current = sandwich_orders.pop()
     print(f"I made your {current}.")
     finished_sandwiches.append(current)
-    
-#print list of sandwiches made
+
+#print list of sandwiches 
+print("\nYour full order was made:")
+for sandwich in finished_sandwiches:
+    print(f"-{sandwich}")
